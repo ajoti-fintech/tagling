@@ -1,0 +1,26 @@
+{
+  "name": "tagling-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tagling API — zero-dependency node:http + PostgreSQL backend for the Tagling full-stack learning platform.",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "node --watch --import tsx src/index.ts",
+    "start": "node dist/index.js",
+    "build": "node build.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "dotenv": "17.3.1",
+    "pg": "8.20.0"
+  },
+  "devDependencies": {
+    "@types/node": "22.19.15",
+    "@types/pg": "8.18.0",
+    "esbuild": "0.25.12",
+    "typescript": "5.9.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

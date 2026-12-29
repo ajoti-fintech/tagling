@@ -1,0 +1,33 @@
+# dependencies
+node_modules/
+server/node_modules/
+
+# next.js
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# env & secrets
+.env
+.env.*
+!.env.example
+server/.env
+server/.env.*
+!server/.env.example
+.vercel
+
+# local-only ops scripts & temp keys (never commit)
+ops/
+gh-pat.txt
+render-key.txt
+vercel-key.txt
+
+# build output
+server/dist/
+
+# logs & os noise
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
