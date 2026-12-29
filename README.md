@@ -4,6 +4,17 @@
 
 Tagling is a full-stack learning platform: 16 modules and 53 lessons covering HTML, CSS, JavaScript, React, Node, REST APIs, SQL/PostgreSQL and deployment, plus quizzes, hands-on challenges, a sandboxed playground, AI code review/debugging, a glossary, a searchable lesson index, and a real server-graded leaderboard.
 
+## Live
+
+| What | URL |
+| --- | --- |
+| App (canonical) | <https://tagling.devs.surf> |
+| Vercel alias | <https://tagling-app.vercel.app> |
+| API (Render) | <https://tagling-api.onrender.com> (`/api/health`) |
+| Source | <https://github.com/ajoti-fintech/tagling> |
+
+Vercel builds the Next.js app on `main` with `NEXT_PUBLIC_SITE_URL=https://tagling.devs.surf` and `NEXT_PUBLIC_API_URL=https://tagling-api.onrender.com`. Render runs the API from `server/` on `main` (Oregon, free instance - first request after idle is a cold start) against Render PostgreSQL `tagling-db`.
+
 ## Stack
 
 | Layer | Technology |
@@ -49,8 +60,8 @@ Frontend (Vercel):
 
 | Variable | Purpose |
 | --- | --- |
-| `NEXT_PUBLIC_API_URL` | Public origin of the Render API, e.g. `https://tagling-api.onrender.com`. Leave unset locally to use the rewrite proxy. |
-| `NEXT_PUBLIC_SITE_URL` | Canonical public origin used for metadata, Open Graph, JSON-LD, `robots.txt` and `sitemap.xml`, e.g. `https://tagling.devs.surf`. Falls back to `https://tagling-app.vercel.app`. |
+| `NEXT_PUBLIC_API_URL` | Public origin of the Render API (`https://tagling-api.onrender.com` in production). Leave unset locally to use the rewrite proxy. |
+| `NEXT_PUBLIC_SITE_URL` | Canonical public origin used for metadata, Open Graph, JSON-LD, `robots.txt` and `sitemap.xml` (`https://tagling.devs.surf`). Falls back to `https://tagling-app.vercel.app`. |
 
 Backend (`server/.env` on Render):
 
