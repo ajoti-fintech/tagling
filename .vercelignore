@@ -1,0 +1,13 @@
+ops/
+server/
+node_modules/
+.next/
+.vercel/
+*.log
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+gh-pat.txt
+render-key.txt
+vercel-key.txt
